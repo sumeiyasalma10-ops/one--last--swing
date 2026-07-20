@@ -205,6 +205,7 @@ music.play().catch(function(error){
 
     bubble.style.top = msg.top;
     bubble.style.left = msg.left;
+    bubble.style.maxWidth = "80vw";
 
     bubble.innerHTML = `
         <div class="typing">
