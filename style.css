@@ -320,4 +320,33 @@ transform:translateY(-8px);
 
     transform:scale(1.08);
 
+}@media (max-width: 768px) {
+
+    .bubble{
+        max-width: 80%;
+        font-size: 18px;
+        padding: 16px 20px;
+    }
+
+    #title h1{
+        font-size: 55px;
+        letter-spacing: 3px;
+    }
+
+    #title p{
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+
+    #question{
+        font-size: 42px;
+        text-align: center;
+        padding: 0 20px;
+    }
+
+    #board{
+        flex-direction: column;
+        gap: 15px;
+    }
+
 }
